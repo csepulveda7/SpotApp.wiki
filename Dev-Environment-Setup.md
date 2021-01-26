@@ -1,4 +1,4 @@
-# Development Environment Setup
+## Getting Started
 
 Follow these instructions to get you started in contributing to the SPOT app.
 
