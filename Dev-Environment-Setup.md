@@ -91,17 +91,16 @@ To build and test the app you can:
 ```
 npm i -g react-native-cli
 ```
-2.  (Optional) [Fork the repository](https://help.github.com/en/github/getting-started-with-github/fork-a-repo) (if you plan on contributing to the app).
-3. Open command prompt/terminal and navigate to the directory you want to download the SpotApp repository, preferably the Desktop.
-4. Clone the original (or forked) repository. Note that this will create the folder **SpotApp** in the directory you are currently in.
+2. Open command prompt/terminal and navigate to the directory you want to download the SpotApp repository, preferably the Desktop.
+3. Clone the original repository. Note that this will create the folder **SpotApp** in the directory you are currently in.
 ```
 git clone https://github.com/csepulveda7/SpotApp.git
 ```
-5. Navigate inside the cloned repository.
+4. Navigate inside the cloned repository.
 ```
 cd SpotApp
 ```
-6. Install the dependencies used in this project using the **n**ode **p**ackage **m**anager.
+5. Install the dependencies used in this project using the **n**ode **p**ackage **m**anager.
 ```
 npm install
 ```
