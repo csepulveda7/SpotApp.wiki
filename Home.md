@@ -1,6 +1,3 @@
-**Welcome to the Spot Mobile App wiki!**
+Welcome to **SPOT** - the open-source, dog breed identification app
 
-Soon we'll have all documentation related to our project in this wiki, stay tuned. 
-
-
-
+This wiki is the main source of documentation for **developers** contributing to the SPOT project.
