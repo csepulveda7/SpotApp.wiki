@@ -1,4 +1,5 @@
-These are the most relevant code styling rules being used for the SPOT app.
+These are the most relevant code styling rules being used for the SPOT app. For all the rules, check out the ESLint file, [.eslintrc.yml](https://github.com/csepulveda7/SpotApp/blob/main/.eslintrc.yml).
+
 * **Local imports should be the last import statement**.
 * **`import` statements** are placed at the start of the file, without any empty lines in between them.
   ```js
