@@ -1,5 +1,5 @@
 ## Table of Contents
-1. [Introduction](https://github.com/csepulveda7/SpotApp/wiki/Javascript-Cheatsheet/_edit#introduction)
+1. [Introduction](https://github.com/csepulveda7/SpotApp/wiki/Javascript-Cheatsheet/#introduction)
 2. [Conditionals](https://github.com/csepulveda7/SpotApp/wiki/Javascript-Cheatsheet/_edit#conditionals)
 3. [Functions](https://github.com/csepulveda7/SpotApp/wiki/Javascript-Cheatsheet/_edit#functions)
 4. [Scope](https://github.com/csepulveda7/SpotApp/wiki/Javascript-Cheatsheet/_edit#scope)
