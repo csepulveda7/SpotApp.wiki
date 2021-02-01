@@ -893,3 +893,143 @@ console.log(myCat.name);
 // Assignment invokes the setter
 myCat.name = 'Yankee';
 ```
+
+## Classes
+
+### Class
+JavaScript supports the concept of classes as a syntax for creating objects. Classes specify the shared properties and methods that objects produced from the class will have.
+* When an object is created based on the class, the new object is referred to as an instance of the class. New instances are created using the `new` keyword.
+* The code sample shows a class that represents a `Song`. A new object called `mySong` is created underneath and the `.play()` method on the class is called. The result would be the text `Song playing!` printed in the console.
+```javascript
+class Song {
+  constructor() {
+    this.title;
+    this.author;
+  }
+  
+  play() {
+    console.log('Song playing!');
+  }
+}
+ 
+const mySong = new Song();
+mySong.play();
+```
+### Class Constructor
+Classes can have a `constructor` method. This is a special method that is called when the object is created (instantiated). Constructor methods are usually used to set initial values for the object.
+```javascript
+class Song {
+  constructor(title, artist) {
+    this.title = title;
+    this.artist = artist;
+  }
+}
+ 
+const mySong = new Song('Bohemian Rhapsody', 'Queen');
+console.log(mySong.title);
+```
+### Class Methods
+Properties in objects are separated using commas. This is not the case when using the `class` syntax. Methods in classes do not have any separators between them.
+```javascript
+class Song {
+  play() {
+    console.log('Playing!');
+  }
+  
+  stop() {
+    console.log('Stopping!');
+  }
+}
+```
+### Static Methods
+Within a JavaScript class, the `static` keyword defines a static method for a class. Static methods are not called on individual instances of the class, but are called on the class itself. Therefore, they tend to be general (utility) methods.
+```javascript
+class Dog {
+  constructor(name) {
+    this._name = name;  
+  }
+  
+  introduce() { 
+    console.log('This is ' + this._name + ' !');  
+  }
+  
+  // A static method
+  static bark() {
+    console.log('Woof!');  
+  }
+}
+ 
+const myDog = new Dog('Buster');
+myDog.introduce();
+ 
+// Calling the static method
+Dog.bark();
+```
+### extends
+JavaScript classes support the concept of inheritance — a child class can extend a parent class. This is accomplished by using the `extends` keyword as part of the class definition.
+* Child classes have access to all of the instance properties and methods of the parent class. They can add their own properties and methods in addition to those. A child class constructor calls the parent class constructor using the `super()` method.
+```javascript
+// Parent class
+class Media {
+  constructor(info) {
+    this.publishDate = info.publishDate;
+    this.name = info.name;
+  }
+}
+ 
+// Child class
+class Song extends Media {
+  constructor(songData) {
+    super(songData);
+    this.artist = songData.artist;
+  }
+}
+ 
+const mySong = new Song({ 
+  artist: 'Queen', 
+  name: 'Bohemian Rhapsody', 
+  publishDate: 1975
+});
+```
+
+## Modules
+
+### Import Javascript modules with the require function
+In Node.js, the `require` function can used to import code from another file into the current script.
+```javascript
+var moduleA = require( "./module-a.js" );
+ 
+// The .js extension is optional
+var moduleA = require( "./module-a" );
+// Both ways will produce the same result.
+ 
+// Now the functionality of moduleA can be used
+console.log(moduleA.someFunctionality)
+```
+### Javascript export default
+As of ES6, the export default keywords allow for a single variable or function to be exported, then, in another script, it will be straightforward to import the default export.
+* After using the export default it is possible to import a variable or function without using the `require()` function.
+```javascript
+// module "moduleA.js"
+export default function cube(x) {
+  return x * x * x;
+}
+ 
+// In main.js
+import cube from './moduleA.js';
+// Now the `cube` function can be used straightforwardly.
+console.log(cube(3)); // 27
+```
+### Intermediate Javascript: Export Module
+To make an object in our Javascript file exportable as a module in Node.js, we assign the object to the `exports` property of `module`.
+```javascript
+let Course = {};
+Course.name = "Javascript Node.js"
+module.exports = Course;
+```
+### Using the import keyword in Javascript
+As of ES6, the `import` keyword can be used to import functions, objects or primitives previously exported into the current script.
+* There are many ways to use the `import` keyword, for example, you can import all the exports from a script by using the `*` selector as follows: `import * from 'module_name';`.
+
+* A single function can be imported with curly brackets as follows: `import {funcA} as name from 'module_name';`
+* Or many functions by name: `import {funcA, funcB} as name from 'module_name';`
