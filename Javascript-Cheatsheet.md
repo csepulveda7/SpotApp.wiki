@@ -11,7 +11,7 @@
 10. [Modules](#modules)
 11. [Promises](#promises)
 12. [Async-Await](#async-await)
-13. [Requests](#requests)
+13. [Extra Resources](#extra-resources)
 
 ## Introduction
 ### console.log()
@@ -1033,3 +1033,289 @@ As of ES6, the `import` keyword can be used to import functions, objects or prim
 
 * A single function can be imported with curly brackets as follows: `import {funcA} as name from 'module_name';`
 * Or many functions by name: `import {funcA, funcB} as name from 'module_name';`
+
+## Promises
+The `Promise` object represents the eventual completion (or failure) of an asynchronous operation and its resulting value.
+
+A `Promise` is a proxy for a value not necessarily known when the promise is created. It allows you to associate handlers with an asynchronous action's eventual success value or failure reason. This lets asynchronous methods return values like synchronous methods: instead of immediately returning the final value, the asynchronous method returns a promise to supply the value at some point in the future.
+
+## States of a Javascript Promise
+A JavaScript `Promise` object can be in one of three states: `pending`, `resolved`, or `rejected`.
+
+* While the value is not yet available, the `Promise` stays in the `pending` state. Afterward, it transitions to one of the two states: `resolved` or `rejected`.
+
+* A resolved promise stands for a successful completion. Due to errors, the promise may go in the `rejected` state.
+
+* In the given code block, if the `Promise` is on `resolved` state, the first parameter holding a callback function of the `then()` method will print the resolved value. Otherwise, an alert will be shown.
+```javascript
+const promise = new Promise((resolve, reject) => {
+  const res = true;
+  // An asynchronous operation.
+  if (res) {
+    resolve('Resolved!');
+  }
+  else {
+    reject(Error('Error'));
+  }
+});
+
+promise.then((res) => console.log(res), (err) => alert(err));
+```
+### The .catch() method for handling rejection
+
+The function passed as the second argument to a `.then()` method of a promise object is used when the promise is rejected. An alternative to this approach is to use the JavaScript `.catch()` method of the promise object. The information for the rejection is available to the handler supplied in the `.catch()` method.
+```javascript
+const promise = new Promise((resolve, reject) => {  
+  setTimeout(() => {
+    reject(Error('Promise Rejected Unconditionally.'));
+  }, 1000);
+});
+ 
+promise.then((res) => {
+  console.log(value);
+});
+ 
+promise.catch((err) => {
+  alert(err);
+});
+```
+### JavaScript Promise.all()
+
+The JavaScript `Promise.all()` method can be used to execute multiple promises in parallel. The function accepts an array of promises as an argument. If all of the promises in the argument are resolved, the promise returned from `Promise.all()` will resolve to an array containing the resolved values of all the promises in the order of the initial array. Any rejection from the list of promises will cause the greater promise to be rejected.
+
+* In the code block, `3` and `2` will be printed respectively even though `promise1` will be resolved after `promise2`.
+```javascript
+const promise1 = new Promise((resolve, reject) => {
+  setTimeout(() => {
+    resolve(3);
+  }, 300);
+});
+const promise2 = new Promise((resolve, reject) => {
+  setTimeout(() => {
+    resolve(2);
+  }, 200);
+});
+ 
+Promise.all([promise1, promise2]).then((res) => {
+  console.log(res[0]);
+  console.log(res[1]);
+});
+```
+### Executor function of JavaScript Promise object
+
+A JavaScript promise’s executor function takes two functions as its arguments. The first parameter represents the function that should be called to resolve the promise and the other one is used when the promise should be rejected. A `Promise` object may use any one or both of them inside its executor function.
+
+* In the given example, the promise is always resolved unconditionally by the `resolve` function. The `reject` function could be used for a rejection.
+```javascript
+const executorFn = (resolve, reject) => {
+  resolve('Resolved!');
+};
+ 
+const promise = new Promise(executorFn);
+```
+### .then() method of a JavaScript Promise object
+
+The `.then()` method of a JavaScript `Promise` object can be used to get the eventual result (or error) of the asynchronous operation.
+
+`.then()` accepts two function arguments. 
+* The first handler supplied to it will be called if the promise is resolved. 
+* The second one will be called if the promise is rejected.
+```javascript
+const promise = new Promise((resolve, reject) => {    
+  setTimeout(() => {
+    resolve('Result');
+  }, 200);
+});
+ 
+promise.then((res) => {
+  console.log(res);
+}, (err) => {
+  alert(err);
+});
+```
+### setTimeout()
+
+`setTimeout()` is an asynchronous JavaScript function that executes a code block or evaluates an expression through a callback function after a delay set in milliseconds.
+```javascript
+const loginAlert = () =>{
+  alert('Login');
+};
+ 
+setTimeout(loginAlert, 6000);
+```
+### Avoiding nested Promise and .then()
+
+In JavaScript, when performing multiple asynchronous operations in a sequence, promises should be composed by chaining multiple `.then()` methods. This is better practice than nesting.
+
+* Chaining helps streamline the development process because it makes the code more readable and easier to debug.
+```javascript
+const promise = new Promise((resolve, reject) => {  
+  setTimeout(() => {
+    resolve('*');
+  }, 1000);
+});
+ 
+const twoStars = (star) => {  
+  return (star + star);
+};
+ 
+const oneDot = (star) => {  
+  return (star + '.');
+};
+ 
+const print = (val) => {
+  console.log(val);
+};
+ 
+// Chaining them all together
+promise.then(twoStars).then(oneDot).then(print);
+```
+### Creating a Javascript Promise object
+
+An instance of a JavaScript `Promise` object is created using the `new` keyword.
+
+* The constructor of the `Promise` object takes a function, known as the executor function, as the argument. 
+* This function is responsible for resolving or rejecting the promise.
+```javascript
+const executorFn = (resolve, reject) => {
+  console.log('The executor function of the promise!');
+};
+ 
+const promise = new Promise(executorFn);
+```
+### JavaScript Promise Object
+
+A JavaScript `Promise` is an object that can be used to get the outcome of an asynchronous operation when that result is not instantly available.
+
+Since JavaScript code runs in a non-blocking manner, promises become essential when we have to wait for some asynchronous operation without holding back the execution of the rest of the code.
+
+### Chaining multiple .then() methods
+
+The `.then()` method returns a Promise, even if one or both of the handler functions are absent. Because of this, multiple `.then()` methods can be chained together. This is known as composition.
+
+* In the code block, a couple of `.then()` methods are chained together. Each method deals with the resolved value of their respective promises.
+```javascript
+const promise = new Promise(resolve => setTimeout(() => resolve('dAlan'), 100));
+ 
+promise.then(res => {
+  return res === 'Alan' ? Promise.resolve('Hey Alan!') : Promise.reject('Who are you?')
+}).then((res) => {
+  console.log(res)
+}, (err) => {
+  alert(err)
+});
+```
+
+## Async-Await
+###Resolving JavaScript Promises
+
+When using JavaScript `async...await`, multiple asynchronous operations can run concurrently. If the resolved value is required for each promise initiated, `Promise.all()` can be used to retrieve the resolved value, avoiding unnecessary blocking.
+```javascript
+let promise1 = Promise.resolve(5);
+let promise2 = 44;
+let promise3 = new Promise(function(resolve, reject) {
+  setTimeout(resolve, 100, 'foo');
+});
+ 
+Promise.all([promise1, promise2, promise3]).then(function(values) {
+  console.log(values);
+});
+// expected output: Array [5, 44, "foo"]
+```
+### Asynchronous JavaScript function
+
+An asynchronous JavaScript function can be created with the `async` keyword before the `function` name, or before `()` when using the `async` arrow function. An async function always returns a promise.
+```javascript
+function helloWorld() {
+  return new Promise(resolve => {
+    setTimeout(() => {
+      resolve('Hello World!');
+    }, 2000);
+  });
+}
+ 
+const msg = async function() { //Async Function Expression
+  const msg = await helloWorld();
+  console.log('Message:', msg);
+}
+ 
+const msg1 = async () => { //Async Arrow Function
+  const msg = await helloWorld();
+  console.log('Message:', msg);
+}
+ 
+msg(); // Message: Hello World! <-- after 2 seconds
+msg1(); // Message: Hello World! <-- after 2 seconds
+```
+### Async Await Promises
+
+The `async...await` syntax in ES6 offers a new way to write more readable and scalable code to handle promises. It uses the same features that were already built into JavaScript.
+```javascript
+function helloWorld() {
+  return new Promise(resolve => {
+    setTimeout(() => {
+      resolve('Hello World!');
+    }, 2000);
+  });
+}
+ 
+async function msg() {
+  const msg = await helloWorld();
+  console.log('Message:', msg);
+}
+ 
+msg(); // Message: Hello World! <-- after 2 seconds
+```
+### Using async await syntax
+
+Constructing one or more promises or calls without `await` can allow multiple `async` functions to execute simultaneously. Through this approach, a program can take advantage of concurrency, and asynchronous actions can be initiated within an `async` function. Since using the `await` keyword halts the execution of an `async` function, each async function can be awaited once its value is required by program logic.
+
+### JavaScript async…await advantage
+
+The JavaScript `async...await` syntax allows multiple promises to be initiated and then resolved for values when required during execution of the program. As an alternate to chaining `.then()` functions, it offers better maintainablity of the code and a close resemblance synchronous code.
+
+### Async Function Error Handling
+
+JavaScript `async` functions uses `try...catch` statements for error handling. This method allows shared error handling for synchronous and asynchronous code.
+```javascript
+let json = '{ "age": 30 }'; // incomplete data
+ 
+try {
+  let user = JSON.parse(json); // <-- no errors
+  alert( user.name ); // no name!
+} catch (e) {
+  alert( "Invalid JSON data!" );
+}
+```
+
+### JavaScript aysnc await operator
+
+The JavaScript `async...await` syntax in ES6 offers a new way to write more readable and scalable code to handle promises. A JavaScript `async` function can contain statements preceded by an `await` operator. The operand of `await` is a promise. At an `await` expression, the execution of the async function is paused and waits for the operand promise to resolve. The `await` operator returns the promise’s resolved value. An `await` operand can only be used inside an `async` function.
+```javascript
+function helloWorld() {
+  return new Promise(resolve => {
+    setTimeout(() => {
+      resolve('Hello World!');
+    }, 2000);
+  });
+}
+ 
+async function msg() {
+  const msg = await helloWorld();
+  console.log('Message:', msg);
+}
+ 
+msg(); // Message: Hello World! <-- after 2 seconds
+```
+
+## Extra Resources
+* Best Documentation: [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+* [Tutorials Point- JavaScript](https://www.tutorialspoint.com/javascript/index.htm)
+* [JavaScript Concepts to Master Before Learning React](https://blog.logrocket.com/javascript-concepts-before-learning-react/)
+* [Learn Modern JavaScript in 1 Hour](https://www.youtube.com/watch?v=NCwa_xi0Uuc)
+
+* [The Odin Project](https://www.theodinproject.com/courses/foundations)
+* [W3Schools](https://www.w3schools.com)
+* [W3Resource](https://www.w3resource.com/)
+* [Geeks4Geeks](https://www.geeksforgeeks.org/)
+* [Practice Examples](https://practice.geeksforgeeks.org/)
