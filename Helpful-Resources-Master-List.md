@@ -60,7 +60,8 @@ Dependencies:
 * [React Native Safe Area Context](https://github.com/th3rdwave/react-native-safe-area-context)
 * [React-Native-Community/Masked View](https://github.com/react-native-masked-view/masked-view)
 
-### [Redux](https://www.tutorialspoint.com/redux/index.htm)
+### [Redux](https://www.smashingmagazine.com/2016/06/an-introduction-to-redux/)
+Used for application state management. Redux maintains the state of an entire application in a single immutable state tree (object), which can't be changed directly. When something changes, a new object is created (using actions and reducers).
 ***
 Pre-requisites to understand Redux:
 * [Model-View-Controller (MVC)](https://www.geeksforgeeks.org/mvc-design-pattern/)
@@ -125,36 +126,63 @@ Extra Resources:
      * [Image Classification on React Native](https://heartbeat.fritz.ai/image-classification-on-react-native-with-tensorflow-js-and-mobilenet-48a39185717c)
 
 ## Back-end Development
-### Node
-* https://www.codementor.io/@donovan68/integrating-react-native-apps-with-back-end-code-using-fetch-api-q51f5ilo6
-* https://codeburst.io/integrating-react-native-apps-with-back-end-code-using-fetch-api-8aeb83dfb428
-* https://medium.com/coderinred/structuring-backend-connections-in-react-and-react-native-60565515948e
-* https://www.freecodecamp.org/news/create-a-react-frontend-a-node-express-backend-and-connect-them-together-c5798926047c/ 
-* https://reactnative.dev/docs/network
-* https://medium.com/coderinred/creating-a-react-native-app-with-node-js-backend-part-1-8fe79ac0f893
+### [Node](https://nodejs.org/en/)
+An open-source, cross-platform, back-end JavaScript runtime environment that runs on the Chrome V8 engine and executes JavaScript code outside a web browser. 
+* [Integrating RN Apps w/ Backend](https://codeburst.io/integrating-react-native-apps-with-back-end-code-using-fetch-api-8aeb83dfb428)
+* [How to structure Backend Connections in React](https://medium.com/coderinred/structuring-backend-connections-in-react-and-react-native-60565515948e)
+* [Networking w/ backend on React Native](https://reactnative.dev/docs/network)
+* [Creating A RN App w/ NodeJS](https://medium.com/coderinred/creating-a-react-native-app-with-node-js-backend-part-1-8fe79ac0f893)
 
-### Express
-* Coming Soon
+### [Express](https://expressjs.com/)
+A minimal and flexible Node.js web application framework that provides a robust set of features for web and mobile applications.
+* [ExpressJS Tutorial](https://www.tutorialspoint.com/expressjs/index.htm)
+* [Connect React w/ Node & Express](https://www.freecodecamp.org/news/create-a-react-frontend-a-node-express-backend-and-connect-them-together-c5798926047c/)
+* [Create React App w/ Express Backend](https://daveceddia.com/create-react-app-express-backend/)
 
-### REST APIs
-* Coming Soon
+### [Fetch API](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API)
+A simple interface for fetching resources. Fetch makes it easier to make web requests and handle responses than with the older XMLHttpRequest, which often requires additional logic
+* [Learn Fetch API in 6 Minutes](https://www.youtube.com/watch?v=cuEtnrL9-H0)
+* [How To Use the JavaScript Fetch API to Get Data](https://www.digitalocean.com/community/tutorials/how-to-use-the-javascript-fetch-api-to-get-data)
+* [Fetch API Tutorial](https://www.youtube.com/watch?v=Oive66jrwBs)
+* [Asynchronous JavaScript Tutorial- The Fetch API](https://www.youtube.com/watch?v=drK6mdA9d_M)
 
-### PetFinder API
-* Coming Soon
+### [REST APIs](https://www.redhat.com/en/topics/api/what-is-a-rest-api)
+A REST API (also known as RESTful API) is an application programming interface (API or web API) that conforms to the constraints of REST architectural style and allows for interaction with RESTful web services.
+* [REST API Tutorial](https://restfulapi.net/)
+* [Understanding And Using REST APIs](https://www.smashingmagazine.com/2018/01/understanding-using-rest-api/)
+* [How to Create a REST API w/ Express in Node](https://www.robinwieruch.de/node-express-server-rest-api)
+* [Hosting React and a REST API w/ Express](https://medium.com/byte-sized-react/hosting-react-and-a-rest-api-with-express-28f7ba5a4cc4)
 
-### Wikipedia API
-* Coming Soon
+### [PetFinder API](https://www.petfinder.com/developers/)
+Allows you to access the Petfinder database of hundreds of thousands of pets ready for adoption and over ten thousand animal welfare organizations. 
+* [How-to guide for the Petfinder API](https://github.com/helenuria/Petfinder-API)
+* [PetFinder API Docs](https://www.petfinder.com/developers/v2/docs/)
+
+### [MediaWiki API](https://www.mediawiki.org/wiki/API:Main_page)
+Wikipedia is built using MediaWiki. This API allows us to get direct access to data contained in MediaWiki databases, including Wikipedia articles.
+* [Wikipedia API: Fetching Wikipedia Contents](https://www.youtube.com/watch?v=nEdrRC0s9Ec)
+* [Using Wikipedia API to Fetch Articles](https://www.youtube.com/watch?v=D61PL-wsyo8)
+* [Using Wikipedia API for Search](https://www.youtube.com/watch?v=Dk6Wopar10k)
+* [MediaWiki API Code Example](https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvsection=0&titles=pizza)
+[Check out the MediaWiki Docs](https://en.wikipedia.org/w/api.php)
+
 
 ## Database & Storage
 ### [Firebase](https://www.tutorialspoint.com/firebase/index.htm)
-* [Firestore](https://firebase.google.com/docs/firestore)
-     * [Getting Started w/ Firestore](https://firebase.google.com/docs/firestore/quickstart)
+Firebase is a Backend-as-a-Service (Baas). It provides developers with a variety of tools and services to help them develop quality apps. It is built on Google’s infrastructure.
+
+
+* [Firestore](https://firebase.google.com/docs/firestore)- a cloud-hosted, NoSQL database that your iOS, Android, and web apps can access directly via native SDKs. 
+* [Getting Started w/ Firestore](https://firebase.google.com/docs/firestore/quickstart)
 * [Functions/API](https://firebase.google.com/docs/reference)
 
 Extra Resources:
-     * [Firebase Beginner's Guide](https://www.youtube.com/watch?v=9kRgVxULbag)
-     * [Firebase Basics](https://www.youtube.com/watch?v=q5J5ho7YUhA)
-     * [In-Depth Tutorial Playlist](https://www.youtube.com/watch?v=4d-gIPGzmK4&list=PL4cUxeGkcC9itfjle0ji1xOZ2cjRGY_WB)
+     
+* [Firebase Beginner's Guide](https://www.youtube.com/watch?v=9kRgVxULbag)
+     
+* [Firebase Basics](https://www.youtube.com/watch?v=q5J5ho7YUhA)
+     
+* [In-Depth Tutorial Playlist](https://www.youtube.com/watch?v=4d-gIPGzmK4&list=PL4cUxeGkcC9itfjle0ji1xOZ2cjRGY_WB)
 
 Check out the [Firebase Docs](https://firebase.google.com/docs)
 
