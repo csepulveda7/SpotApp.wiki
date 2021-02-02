@@ -87,6 +87,8 @@ Tutorial Videos:
 
 Check out the [Redux Docs](https://redux.js.org/introduction/getting-started)
 
+Check out this [example app](https://github.com/gothinkster/react-redux-realworld-example-app)
+
 ### [Redux Thunk](https://github.com/reduxjs/redux-thunk)
 Thunk middleware for Redux. Allows for asynchronous logic.
 * [What the heck is 'thunk'?](https://daveceddia.com/what-is-a-thunk/)
