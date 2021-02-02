@@ -28,7 +28,7 @@ Feel free to add any other resources that you find helpful for working on the pr
     * Class Components vs. Functional Components
 * State & Lifecycle
     * Component State
-    * React Hooks
+    * [React Hooks](https://reactjs.org/docs/hooks-reference.html)
 * Styling and CSS
 * Conditional Rendering
 * Handling Events
