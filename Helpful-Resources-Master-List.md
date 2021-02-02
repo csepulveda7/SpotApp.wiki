@@ -22,7 +22,9 @@ Feel free to add any other resources that you find helpful for working on the pr
 
 ## Front-end Development
 ### [React](https://www.tutorialspoint.com/reactjs/index.htm)
-* [React Native](https://www.tutorialspoint.com/react_native/index.htm)
+A declarative, efficient, and flexible JavaScript library for building user interfaces.
+
+* [React Native](https://www.tutorialspoint.com/react_native/index.htm)- A framework for building native apps using React.
 * [Components & Props](https://reactjs.org/docs/components-and-props.html)
     * [Passing Functions to Components](https://reactjs.org/docs/faq-functions.html)
     * [Class Components vs. Functional Components](https://dev.to/danielleye/react-class-component-vs-function-component-with-hooks-13dg)
@@ -59,13 +61,14 @@ Dependencies:
 * [React-Native-Community/Masked View](https://github.com/react-native-masked-view/masked-view)
 
 ### [Redux](https://www.tutorialspoint.com/redux/index.htm)
-Pre-requisites:
+***
+Pre-requisites to understand Redux:
 * [Model-View-Controller (MVC)](https://www.geeksforgeeks.org/mvc-design-pattern/)
 * [Flux Explained](https://www.youtube.com/watch?v=RbgU-zvbX1o)
     * [Flux Dataflow](https://facebook.github.io/flux/docs/in-depth-overview/):
       
 ![Flux Diagram](https://www.clariontech.com/hs-fs/hubfs/Image2-61.png?width=513&name=Image2-61.png)
-
+***
 * [Redux Explained](https://www.youtube.com/watch?v=nFryvdyMI8s)
     * [Redux Dataflow](https://redux.js.org/tutorials/fundamentals/part-2-concepts-data-flow):
      
