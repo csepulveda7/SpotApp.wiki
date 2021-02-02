@@ -26,4 +26,3 @@ Unit tests are typically automated tests written and run by software developers 
 ### Using Jest on ReactJS
 * [Jest Docs: ReactJS](https://jestjs.io/docs/en/tutorial-react)
 * [React Testing Tutorial](https://reactgo.com/react-testing-tutorial-jest/)
-* 
