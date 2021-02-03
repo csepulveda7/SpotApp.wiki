@@ -1,1 +1,1 @@
-_Insert Figma mockup here_
+[Prototype and Wireframe Link](https://www.figma.com/file/NCPt5b6yBtPeFukML75Z1W/SPOT-App?node-id=0%3A1)
