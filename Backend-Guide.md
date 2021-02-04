@@ -17,17 +17,17 @@ REST is a way to access resources that lie in a particular environment. For exam
 
 The key elements of a RESTful implementation are as follows:
 
-**1. Resources –** The first key element is the resource itself. Let assume that a web application on a server has records of several employees. Let's assume the URL of the web application is http://demo.guru99.com. Now in order to access an employee record resource via REST services, one can issue the command http://demo.guru99.com/employee/1 - This command tells the web server to please provide the details of the employee whose employee number is 1.
+**1. Resources –** The first key element is the resource itself. Let assume that a web application on a server has records of several employees. Let's assume the URL of the web application is http://demo.guru99.com. Now in order to access an employee record resource via REST services, one can issue the command http://example.com/employee/1 - This command tells the web server to please provide the details of the employee whose employee number is 1.
 
-**2. Request Method -** These describe what you want to do with the resource. A browser issues a GET verb to instruct the endpoint it wants to get data. However, there are many other verbs available including things like POST, PUT, and DELETE. So in the case of the example http://demo.guru99.com/employee/1 , the web browser is actually issuing a GET Verb because it wants to get the details of the employee record.
+**2. Request Method -** These describe what you want to do with the resource. A browser issues a GET verb to instruct the endpoint it wants to get data. However, there are many other verbs available including things like POST, PUT, and DELETE. So in the case of the example http://example/employee/1 , the web browser is actually issuing a GET Verb because it wants to get the details of the employee record.
 
 **3. Request Headers –** These are additional instructions sent with the request. These might define the type of response required or the authorization details.
 
 **4. Request Body -** Data is sent with the request. Data is normally sent in the request when a POST request is made to the REST web services. In a POST call, the client actually tells the REST web services that it wants to add a resource to the server. Hence, the request body would have the details of the resource which is required to be added to the server.
 
-**5. Response Body –** This is the main body of the response. So in our RESTful API example, if we were to query the web server via the request http://demo.guru99.com/employee/1 , the web server might return an XML document with all the details of the employee in the Response Body.
+**5. Response Body –** This is the main body of the response. So in our RESTful API example, if we were to query the web server via the request http://example/employee/1 , the web server might return an XML document with all the details of the employee in the Response Body.
 
-**6. Response Status Codes –** These codes are the general codes which are returned along with the response from the web server. An example is the code 200 which is normally returned if there is no error when returning a response to the client.
+**6. Response Status Codes –** These codes are the general codes that are returned along with the response from the web server. An example is the code 200 which is normally returned if there is no error when returning a response to the client.
 
 ### RESTful Methods
 Let's assume that we have a RESTful web service is defined at the location. http://example.com/employee. When the client makes any request to this web service, it can specify any of the normal HTTP verbs of GET, POST, DELETE and PUT. 
