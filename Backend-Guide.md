@@ -17,7 +17,7 @@ REST is a way to access resources that lie in a particular environment. For exam
 
 The key elements of a RESTful implementation are as follows:
 
-**1. Resources –** The first key element is the resource itself. Let assume that a web application on a server has records of several employees. Let's assume the URL of the web application is http://demo.guru99.com. Now in order to access an employee record resource via REST services, one can issue the command http://example.com/employee/1 - This command tells the web server to please provide the details of the employee whose employee number is 1.
+**1. Resources –** The first key element is the resource itself. Let assume that a web application on a server has records of several employees. Let's assume the URL of the web application is http://example.com. Now in order to access an employee record resource via REST services, one can issue the command http://example.com/employee/1 - This command tells the web server to please provide the details of the employee whose employee number is 1.
 
 **2. Request Method -** These describe what you want to do with the resource. A browser issues a GET verb to instruct the endpoint it wants to get data. However, there are many other verbs available including things like POST, PUT, and DELETE. So in the case of the example http://example/employee/1 , the web browser is actually issuing a GET Verb because it wants to get the details of the employee record.
 
