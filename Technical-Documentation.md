@@ -48,22 +48,5 @@
 ### User Account Screen
 ![account](https://i.imgur.com/IOeQwuq.jpg)
 
-## Resource Management
-
-## Security
-
-## Performance
-
-## Scalability
-
-## Interoperability
-
-## Internationalization/Localization
-
-## Input/Output
-
-## Fault Tolerance
-
-## Architectural Feasibility
-
-
+## Extra System Diagram (Including Libraries)
+![extra](https://i.imgur.com/B2a9uWC.jpg)
