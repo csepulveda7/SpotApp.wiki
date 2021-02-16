@@ -14,7 +14,8 @@
 ![UML](https://i.imgur.com/Uc95ozg.jpg)
 
 ## User Interface Design
-![wireframe](https://i.imgur.com/Ql42IJq.jpg)
+Click [here](https://www.figma.com/proto/NCPt5b6yBtPeFukML75Z1W/SPOT-App?node-id=66%3A0&scaling=scale-down) to view our prototype
+![wireframe](https://i.imgur.com/x49nxUx.png)
 
 ### Splash
 ![splash](https://i.imgur.com/bUPZ80e.jpg)
