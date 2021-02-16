@@ -1,5 +1,3 @@
-![SpotLogo](https://raw.githubusercontent.com/csepulveda7/SpotApp/main/src/assets/images/SpotLogo.png)
-
 ## System Context Diagram
 ![Context](https://i.imgur.com/LRTguTU.jpg)
 
