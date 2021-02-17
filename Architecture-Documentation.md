@@ -22,14 +22,14 @@ Our system component diagram takes the deepest look into our system by splitting
 
 Component                | Requirement ID 
 ------------             | -------------
-User Controller          | 4 5 6 7 11
-Breeds Controller        | 4 5
+User Controller          | 4 5 6 7 11 24
+Breeds Controller        | 4 5 20
 Machine Learning Model   | 15 16
-User Model               | 4 5 
-Breeds Model             | 4 5 20
-Database System          | 4 6 7 11 20
-Wikipedia API            | 4
-PetFinder API            | 4
+User Model               | 4 5 6 7
+Breeds Model             | 4 5 20 21
+Database System          | 4 6 7 11 20 
+Wikipedia API            | 4 18 19
+PetFinder API            | 4 22 23
 
 ## Code Design (UML Diagram)
 <p align="center">
@@ -43,7 +43,7 @@ Login Page               | 1 11
 Sign Up Page             | 6 7 8 9 
 Main Page                | 11 12
 Pokedex                  | 19  
-Account Page             | 
+Account Page             | 24
 Camera Popup             | 13 14 15
 Breed Page               | 18 
 Confirm Breed Popup      | 16 17 18
