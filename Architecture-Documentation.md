@@ -36,6 +36,8 @@ PetFinder API            | 4 22 23
   <img src="https://i.imgur.com/HF9qwGk.png" alt="UML" width="900" height="700">
 </p>
 
+Our UML class diagram allows us to break down our code and how it will be designed to allow data to flow between different classes. Our main classes are for our screens and their respective features. These include login, signup, main page, camera, Pokedex/collection, account,  and the breed page. Some of these classes extend others, and others use/share components between each other and their states. 
+
 Class                    | Requirement ID  
 ------------             | -------------
 Splash Page              | 0 1
@@ -54,8 +56,10 @@ Confirm Breed Popup      | 16 17 18
   <img src="https://i.imgur.com/Uc95ozg.jpg" alt="ERD" width="900" height="700">
 </p>
 
+The 'Users' entity is the main entity that holds most of the information that users will reading/writing and interacting with on a regular basis. This entity will hold our users name, email, profile picture, score and a JSON of their collected breeds. The score will be read from the scores entity, which will be a list of all users' scores. We decided to store the scores this way to make it easier later down the line if we want to implement a social feature where we can see other users' scores and compare (leaderboard). The collected breeds entity will store all the breeds names and then refer to another JSON that will give a user's specific stats on that breed, such as whether or not they have 'collected' it yet, how many times they have collected it, and how many points that breed is worth.
+
 ## Business Rules
-insert shit here
+Our app must uphold the expectations of a professional mobile app. This means that users expectations of an app should be met, such as being able to load into the application quickly, login and logout securely, being able to access different features quickly with minimal wait-time for their data, and most importantly feeling assured that the application is not being given access to restricted phone data or features (such as contact or messaging permissions). Other rules include encrypting user passwords, storing user information securely in a cloud database, not giving user's access to change restricted fields in the database, and making sure that any and all information provided to users on the app is as accurate as possible (ML predictions, user stats, breed info, etc.).
 
 ## User Interface Design
 Click [here](https://www.figma.com/proto/NCPt5b6yBtPeFukML75Z1W/SPOT-App?node-id=66%3A0&scaling=scale-down) to try our prototype demo!
