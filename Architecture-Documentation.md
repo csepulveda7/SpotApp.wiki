@@ -147,13 +147,13 @@ Screens                  | User Stories ID
 ------------             | -------------
 Splash Page              | 0 1
 Login Page               | 1 11
-Registration Page        | 6 7 8 9 
-Email Verification       |
+Registration Page        | 6 7 8
+Email Verification       | 9
 Main Page                | 11 12
 Camera Popup             | 13 14 15 16 17 18
 Collection               | 19  
 Breed Info Screen        | 18
-Nearby Shelters          | 
+Nearby Shelters          | 14
 Account Page             | 24
 
 ## Resource Management
