@@ -20,7 +20,7 @@ Our system container diagram gives a deeper look at our Dog Classification Syste
 
 Our system component diagram takes the deepest look into our system by splitting it up into its most vital components. First we see the mobile app, which will allow users to interact with our dog classification system, hosted on our backend server. The mobile app will communicate to our server through API calls and interact with the appropriate controller for the task it is attempting to do. These controllers will then refer to their respective models in order to get/send the information necessary to follow through with the request. These models will then communicate with either the database system or our external APIs (Wikipedia & Petfinder) to get/send the information necessary, and then send it all back up to the mobile app for users to view. 
 
-Component                | Requirement ID 
+Component                | User Stories ID 
 ------------             | -------------
 User Controller          | 4 5 6 7 11 24
 Breeds Controller        | 4 5 20
@@ -38,7 +38,7 @@ PetFinder API            | 4 22 23
 
 Our UML class diagram allows us to break down our code and how it will be designed to allow data to flow between different classes. Our main classes are for our screens and their respective features. These include login, signup, main page, camera, Pokedex/collection, account,  and the breed page. Some of these classes extend others, and others use/share components between each other and their states. 
 
-Class                    | Requirement ID  
+Class                    | User Stories ID  
 ------------             | -------------
 Splash Page              | 0 1
 Login Page               | 1 11
@@ -56,7 +56,7 @@ Confirm Breed Popup      | 16 17 18
   <img src="https://i.imgur.com/Uc95ozg.jpg" alt="ERD" width="900" height="700">
 </p>
 
-The 'Users' entity is the main entity that holds most of the information that users will reading/writing and interacting with on a regular basis. This entity will hold our users name, email, profile picture, score and a JSON of their collected breeds. The score will be read from the scores entity, which will be a list of all users' scores. We decided to store the scores this way to make it easier later down the line if we want to implement a social feature where we can see other users' scores and compare (leaderboard). The collected breeds entity will store all the breeds names and then refer to another JSON that will give a user's specific stats on that breed, such as whether or not they have 'collected' it yet, how many times they have collected it, and how many points that breed is worth.
+The 'Users' entity is the main entity that holds most of the information that users will reading/writing and interacting with on a regular basis. This entity will hold our user's name, email, profile picture, score, and a JSON of their collected breeds. The score will be read from the scores entity, which will be a list of all users' scores. We decided to store the scores this way to make it easier later down the line if we want to implement a social feature where we can see other users' scores and compare (leaderboard). The collected breeds entity will store all the breeds names and then refer to another JSON that will give a user's specific stats on that breed, such as whether or not they have 'collected' it yet, how many times they have collected it, and how many points that breed is worth.
 
 ## Business Rules
 Our app must uphold the expectations of a professional mobile app. This means that users expectations of an app should be met, such as being able to load into the application quickly, login and logout securely, being able to access different features quickly with minimal wait-time for their data, and most importantly feeling assured that the application is not being given access to restricted phone data or features (such as contact or messaging permissions). Other rules include encrypting user passwords, storing user information securely in a cloud database, not giving user's access to change restricted fields in the database, and making sure that any and all information provided to users on the app is as accurate as possible (ML predictions, user stats, breed info, etc.).
@@ -68,56 +68,93 @@ Click [here](https://www.figma.com/proto/NCPt5b6yBtPeFukML75Z1W/SPOT-App?node-id
   <img src="https://i.imgur.com/qwmLKdX.png" alt="wireframe" width="900" height="700">
 </p>
 
+Our UI wireframe shows how the flow from screen to screen will work and how the users will be navigating through the app to get to and from features. There are multiple different routes throughout our app depending on what the user wants to do, however, we tried to keep our application at a minimum of 6 unique screens (not including popups) that can be easily navigatable in no more than 2 or 3 button clicks or swipes. 
+
 
 ### Splash
 <p align="center">
   <img src="https://i.imgur.com/bUPZ80e.jpg" alt="splash" width="300" height="600">
 </p>
 
+The very first screen users will see is our animated splash screen, which welcomes them to the app while it verifies where to route them to. If they are logged in already they will be routed to the main screen, if they are not logged in they will be sent to the login screen.
+
 ### Login Screen
 <p align="center">
   <img src="https://i.imgur.com/HfQzB7o.jpg" alt="login" width="300" height="600">
 </p>
+
+Our login screen will have a form where users can write their email and password to login into their account. If their login information is authenticated, they will be routed to the Main screen. Users can also navigate to the Registration screen to sign up for an account, and they can also reset their password by clicking on the 'Forgot Password?' link.
 
 ### Registration Screen
 <p align="center">
   <img src="https://i.imgur.com/YyXBtsg.jpg" alt="registration" width="300" height="600">
 </p>
 
+Our registration screen will have a form that allows users to create a new account after they provide the necessary information, such as their email address, name, password, and confirming their password. Once a user has filled out the form, they can click on 'Sign Up' to attempt to register their new account. If they remember or are alerted that they already have an account, they can click on the 'Log in here' button to go back to the Login screen.
+
 ### Email Verification Pop-up
 <p align="center">
   <img src="https://i.imgur.com/6o9prIE.jpg" alt="verify" width="300" height="600">
 </p>
+
+Once users have clicked 'Sign Up' in the Registration screen, if their account creation is successful, they will be routed back to the Login screen but will be shown a popup modal telling them to verify their account through an automated email that they will receive. They can dismiss this alert by pressing 'Continue', and will not be allowed to log in until they verify their account.
 
 ### Main Screen (Camera)
 <p align="center">
   <img src="https://i.imgur.com/wEPHXLl.jpg" alt="main" width="300" height="600">
 </p>
 
+Once a user's account is verified and they log in, they will be sent to the Main screen. This screen is the central hub of the entire app. Users can take pictures straight from this screen since the camera is open at all times here (similar to Snapchat). They can also see what their current score is on the top left, navigate to their collection by tapping the button on the bottom left, or navigate to their account by tapping the button on the bottom right. 
+
 ### Camera (After Picture Taken)
 <p align="center">
   <img src="https://i.imgur.com/OLSqsKC.jpg" alt="camera" width="300" height="600">
 </p>
+
+If a user takes a picture of a dog, they will see a popup modal that indicates whether or not a breed has been spotted in their picture. If their is a dog in the picture, they will be notified of the breed of the dog and shown a picture of that breed, they will then be given the option to add the dog to their collection or retake the picture. 
+
+If the dog in the picture is a 'new breed', meaning they do not have the dog in their collection, it will alert them that a 'New Breed' was 'Spotted'. Lastly, if there is no dog in the picture, they will be notified that they must retake the picture because no dog was detected.
 
 ### Collection Screen
 <p align="center">
   <img src="https://i.imgur.com/dr0IQ90.jpg" alt="collection" width="300" height="600">
 </p>
 
+The collection screen will allow users to swipe through all of the available dog breeds to collect and highlight the ones that they have already spotted. For breeds that users have spotted, it will show a picture of that breed and allow them to press on the name of the breed and navigate to the Breed Info screen.
+
 ### Breed Info Screen
 <p align="center">
   <img src="https://i.imgur.com/0Fma9tX.jpg" alt="breed info" width="300" height="600">
 </p>
+
+The breed information screen will allow users to do 3 separate things. They will be able to see a gallery-like view of the different pictures they have of this breed, they will also be able to read important information about the breed from their Wikipedia page. Lastly, they will be able to see if there are any nearby shelters that have that breed available for adoption (through the PetFinder API). 
 
 ### Nearby Shelters Feature
 <p align="center">
   <img src="https://i.imgur.com/SGReXoS.jpg" alt="shelters" width="300" height="600">
 </p>
 
+Again, the nearby shelters feature will display a list of any animal shelters or adoption centers near the user's location that have that specific dog breed available for adoption. If time permits, we will also like to show the user's an actual 'map view' where they can see the actual geo-location of these shelters in relation to their location, and how many of that breed are available in each location.
+
 ### User Account Screen
 <p align="center">
   <img src="https://i.imgur.com/IOeQwuq.jpg" alt="account" width="300" height="600">
 </p>
+
+A user's account screen will show their profile picture and allow them to change their picture. It will also show any important stats about their dog collecting, such as how many dogs they have spotted in total, how many unique breeds they have collected, how many points they have, etc.
+
+Screens                  | User Stories ID  
+------------             | -------------
+Splash Page              | 0 1
+Login Page               | 1 11
+Registration Page        | 6 7 8 9 
+Email Verification       |
+Main Page                | 11 12
+Camera Popup             | 13 14 15 16 17 18
+Collection               | 19  
+Breed Info Screen        | 18
+Nearby Shelters          | 
+Account Page             | 24
 
 ## Resource Management
 For resource management, we do not believe there will be issues. The app will be using external APIs and an online database, so the large parts of the computation will not be native on the device. As a result, there will not be a large amount of memory required at a given point. We will also not be running database requests and the backend machine learning model at the same time, so the processing power should be relatively small.
