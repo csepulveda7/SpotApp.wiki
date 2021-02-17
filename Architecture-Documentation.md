@@ -20,34 +20,33 @@ Our system container diagram gives a deeper look at our Dog Classification Syste
 
 Our system component diagram takes the deepest look into our system by splitting it up into its most vital components. First we see the mobile app, which will allow users to interact with our dog classification system, hosted on our backend server. The mobile app will communicate to our server through API calls and interact with the appropriate controller for the task it is attempting to do. These controllers will then refer to their respective models in order to get/send the information necessary to follow through with the request. These models will then communicate with either the database system or our external APIs (Wikipedia & Petfinder) to get/send the information necessary, and then send it all back up to the mobile app for users to view. 
 
-Component                | User Story ID 
+Component                | Requirement ID 
 ------------             | -------------
-Mobile App               | 
-User Controller          | 
-Breeds Controller        | 
-Machine Learning Model   | 
-User Model               |  
-Breeds Model             | 
-Database System          | 
-Wikipedia API            | 
-PetFinder API            | 
+User Controller          | 4 5 6 7 11
+Breeds Controller        | 4 5
+Machine Learning Model   | 15 16
+User Model               | 4 5 
+Breeds Model             | 4 5 20
+Database System          | 4 6 7 11 20
+Wikipedia API            | 4
+PetFinder API            | 4
 
 ## Code Design (UML Diagram)
 <p align="center">
   <img src="https://i.imgur.com/HF9qwGk.png" alt="UML" width="900" height="700">
 </p>
 
-Class                    | User Story ID 
+Class                    | Requirement ID  
 ------------             | -------------
-Splash Page              | 
-Login Page               | 
-Sign Up Page             | 
-Main Page                | 
-Pokedex                  |  
+Splash Page              | 0 1
+Login Page               | 1 11
+Sign Up Page             | 6 7 8 9 
+Main Page                | 11 12
+Pokedex                  | 19  
 Account Page             | 
-Camera Popup             | 
-Breed Page               | 
-Confirm Breed Popup      | 
+Camera Popup             | 13 14 15
+Breed Page               | 18 
+Confirm Breed Popup      | 16 17 18
 
 ## Data Design
 ### Database ER Diagram
@@ -117,48 +116,32 @@ Click [here](https://www.figma.com/proto/NCPt5b6yBtPeFukML75Z1W/SPOT-App?node-id
 </p>
 
 ## Resource Management
-For resource management, we do not believe there will be issues. The app will be using external APIs and an online database, so the large parts of the computation will not be native on the device. As a result, there will not be a large amount of memory required at a given point. We will also not be running database requests and the backend machine learning model at the same time, so the processing power should be relatively small.
 
 ## Security
-This project is fairly secure since any sensitive data being used is stored on a database, which uses encrypted data. Nothing will be stored locally on the app, so sensitive data is stored securely. For signing in, the credentials will be sent directly to the database for authentication and to the database for generating new users.
 
 ## Performance
-Since the app is not using a large number of resources, the client-side part of the app should perform well. Any performance issues will come from server-side computations. Even so, the computations running should be efficient and optimized for performance.
 
 ## Scalability
-Since this app is targeted towards a large audience, we can anticipate a large number of people could potentially use it. The app uses a database to handle user information, which is already optimized for a large number of users. The same can be said about the pictures to be stored for each user. The server will be able to handle a large number of requests as well, which allows for scalability. The entire app is based on a user and the data being saved and pulled from a database, so as long as there is room for more users, the app should be able to handle it.
 
 ## Interoperability
-This system will not be sharing any device resources with any other hardware or software. The app should be a fully closed system regarding resources. The app will use a backend server, database, and client; nothing else.
 
 ## Internationalization/Localization
-Everything will be in English.
 
 ## Input/Output
-For I/O, the input is a picture. The output is the processing behind the scenes and the user being able to see their data such as score (based on what breeds they've seen), how many breeds they've seen, and how many dogs they have seen in total.
-This may also include the "memories" where you can see all the photos you have taken up to a certain point.
 
 ## Error Processing
-Being that the only error that can occur based off of user input is the machine learning model not being able to detect what breed dog it is. In this case, you are prompted with a modal that tells you that the breed wasn't detected.
-The rest of the error handling would have to do with the database, as the input is strictly based off of photos that the user takes.
 
 ## Fault Tolerance
-The fault tolerance is low; we rely on Microsoft's Fetch! Machine Learning Model which is extremely reliable.
 
 ## Architectural Feasibility
-Our architectural is generally very feasible. The system works similar to other camera apps on the market that store photos on a database. Being that ours relies on fetching the photos and data from this database, it makes the entire product much easier to manage.
 
 ## Overengineering
-Our app is very simple and straightforward and the only over-engineering we are worried about is the chance of maybe someone scanning a cat, monkey, or some other arbituary animal that isn't a dog. Even so, Microsoft's Fetch! Machine Learning Model is out of the box a very reliable model. That is the only input necessary, so the rest just has to do with storing that information and then processing it.
 
 ## Build-vs-Buy Decisions
-We aren't spending any money, most of the app is built by the ground up. We are using React-Native, React-Native-Elements, and maybe some other small libraries for basic components. This will save us time that we could dedicate to more important features on the application.
 
 ## Reuse
-We are relying on preexisting software; the information about the dogs and the local shelters will be pulled from an API and the machine learning learning model. All of which are well supported, especially Fetch! which was made by a large company, Microsoft, that is very reliable.
 
 ## Change Strategy
-Everyone here is new to the team they are working on so we are developing a strategy to build general concepts for the future and then meet as a team to discuss ways to narrow down each part as we get to it. This allows for us to not have to pour time in to extraneous concepts without being able to modify everything later on down the line.
 
 ## Extra System Diagram (Including Libraries)
 ![Extra](https://i.imgur.com/B2a9uWC.jpg)
