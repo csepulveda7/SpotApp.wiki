@@ -4,6 +4,13 @@ Unit tests are typically automated tests written and run by software developers 
 * [What Is Unit Testing?](https://smartbear.com/learn/automated-testing/what-is-unit-testing/)
 * [Unit Testing Complete Guide](https://www.guru99.com/unit-testing-guide.html)
 
+## Postman: Test/Document Rest APIs
+* [Tutorial](https://www.guru99.com/postman-tutorial.html)
+
+## Testing React Frontend & Node/Express Backend
+* [Using Jest to Test Our Express-Backed React App](https://spin.atomicobject.com/2020/04/22/jest-test-express-react/)
+* [Testing NodeJs/Express API with Jest and Supertest ](https://dev.to/nedsoft/testing-nodejs-express-api-with-jest-and-supertest-1km6)
+
 ## Jest & Supertest
 
 * [Jest Docs](https://jestjs.io/)
