@@ -1,6 +1,3 @@
-
-# User Stories Validation Tests
-
 ## [UID] User Story Template
 
 Step N + 0:  
