@@ -20,6 +20,10 @@ Step N + 0: Navigate to Login page
 Step N + 1: Log in with previously used credentials  
 Step N + 2: Be brought to Main Page of the app  
 
+## [018] As a user, I should be able to logout of my account  
+Step N + 0: On "Account" page and be logged in  
+Step N + 1: Click on Logout button that renders on bottom of page  
+Step N + 2: I am brought to the log in screen and logged out of my account  
 
 ## [022] As a user, I want to see a log in page so I can log in to the app.
 
@@ -117,4 +121,12 @@ Step N + 4: Click verification email
 Step N + 5: Navigate to Log in page  
 Step N + 6: Log in using previous credentials  
 
+## [032] As a user, I want to be able to view the account page
+
+Step N + 0: Be on Main Page  
+Step N + 1: Bottom right should render a button  
+Step N + 2: Click on button  
+Step N + 3: You should be on account page, seen by the "Account" heading at the top  
+Step N + 4: When I load page, my profile picture appears on top, logout button on bottom  
+Step N + 5: I click on the back button, it brings me back to main page  
 
