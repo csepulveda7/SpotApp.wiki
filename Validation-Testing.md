@@ -50,11 +50,15 @@
 ### Main (Camera) Page
 | No. | Step to Reproduce | Expected Behavior |
 |-----|-------------------|-------------------|
-|1|Press 'flip camera' button in icon container|camera is toggled between back and front camera
-|2|Press 'flash' button in icon container|camera flash is toggled between on and off
+|1|Press 'flip camera' icon in camera options container|Camera is toggled between back and front camera
+|2|Press 'flash' icon in camera options container|Camera flash is toggled between on and off
 |3|Press 'collections' page icon|User is brought to 'collections' page
 |4|Press 'account' page icon|User is brought to 'account' page
-|5|
+|5|Press 'capture' button with a recognized breed|Recognized modal is displayed showing your captured image and options to save or retry
+|6|Press 'Add to Collection' button in recognized breed modal|Exit modal
+|7|Press 'Retake Photo' button in recognized breed modal|Exit modal
+|8|Press 'capture' button with an unrecognized breed|Unrecognized modal is displayed showing your captured image and option to retry
+|9|Press 'Retake Photo' button in unrecognized breed modal|Exit modal
 
 <br>
 
