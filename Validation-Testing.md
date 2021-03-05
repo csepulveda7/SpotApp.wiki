@@ -1,132 +1,75 @@
-## [UID] User Story Template
+## On Startup
+| No. | Step to Reproduce | Expected Behavior |
+|-----|-------------------|-------------------|
+|1|Open app|Splash screen is displayed
+|2|Wait a few seconds and user is not logged in|Login page is displayed
+|3|Wait a few seconds and user is previously logged in|Main page is displayed
+  
+<br><br>
 
-Step N + 0:  
-Step N + 1:  
-Step N + 2:  
-Step N + 3:  
-Step N + 4:  
-Step N + 5:  
-Step N + 6:  
-Step N + 7:  
-Step N + 8:  
-Step N + 9:  
+## Authorization Stack
 
+### Login
 
-## [009] As a user, I want to be able to log in to the app so I can use my account.
+| No. | Step to Reproduce | Expected Behavior |
+|-----|-------------------|-------------------|
+|1|Press the email text input|Keyboard appears on phone and you can enter text
+|2|Press the Password text input|Keyboard appears on phone and you can enter text
+|3|Type text inside password field|Password entry is secure and only shows last typed character
+|4|Enter invalid email and invalid password and press 'Login'|Error text displays 'enter a valid email'
+|5|Enter invalid email and valid password and press 'Login'|Error text displays 'enter a valid email'
+|6|Enter valid email and invalid password and press 'Login'|Error text displays 'incorret credentials'
+|7|Enter valid email and valid password and press 'Login'|User sent to 'main' screen
+|8|Click 'forgot password' text|Modal appears with a text input 
+|9|Press the email text input on 'forgot password' modal|Keyboard appears on phone and you can enter text
+|10|Enter invalid email on 'forgot password' modal|Error text displays 'enter a valid email'
+|11|Enter valid email on 'forgot password' modal|Error text displays 'enter a valid email'
+|12|Press 'cancel' button on 'forgot password' modal|Forgot password modal disappears and user is brought to 'login' page
+|13|Press 'register here' text highlighted as a hyperlink|User is brought to 'registration' page
 
-> this will rely on you having an account  
+<br>
 
-Step N + 0: Navigate to Login page  
-Step N + 1: Log in with previously used credentials  
-Step N + 2: Be brought to Main Page of the app  
+### Registration
 
-## [018] As a user, I should be able to logout of my account  
-Step N + 0: On "Account" page and be logged in  
-Step N + 1: Click on Logout button that renders on bottom of page  
-Step N + 2: I am brought to the log in screen and logged out of my account  
+| No. | Step to Reproduce | Expected Behavior |
+|-----|-------------------|-------------------|
+|1|Press the username text input|Keyboard appears on phone and you can enter text
+|2|Press the email text input|Keyboard appears on phone and you can enter text
+|3|Press the password text input|Keyboard appears on phone and you can enter text
+|4|Press the confirm password text input|Keyboard appears on phone and you can enter text
+|5|Enter invalid email and press 'Sign up'|Error text displays 'please enter your email'
+|6|Enter email without '@' and '.' and fill out rest of the fields and press 'Sign up'| Error text displays 'enter a valid email'
+|7|Enter different password and confirm password and press 'Sign up'|Error text displays 'passwords do not match'
+|8|Enter valid information and press 'Sign up'|Alert confirms you have signed up and then brought to 'login' page
+|9|Press 'log in' text highlighted as a hyperlink|User is brought to 'login' page
+  
+<br><br>
 
-## [022] As a user, I want to see a log in page so I can log in to the app.
+## Main Stack
 
-Step N + 0: Load the app  
-Step N + 1: Splash Screen loads  
-Step N + 2: Login page renders input fields:  
-* Email  
-* Password   
+### Main (Camera) Page
+| No. | Step to Reproduce | Expected Behavior |
+|-----|-------------------|-------------------|
+|1|Press 'flip camera' button in icon container|camera is toggled between back and front camera
+|2|Press 'flash' button in icon container|camera flash is toggled between on and off
+|3|Press 'collections' page icon|User is brought to 'collections' page
+|4|Press 'account' page icon|User is brought to 'account' page
+|5|
 
-Step N + 3: Login Page renders Login button  
+<br>
 
+### Account Page
+| No. | Step to Reproduce | Expected Behavior |
+|-----|-------------------|-------------------|
+|1|Press back button on navigation bar|User is brought to 'main' page
+|2|Press 'Log out' button| User is brought to 'login' page
 
-## [023] As a user, I want a main page that can navigate to the rest of the pages
+<br>
 
-Step N + 0: Navigate to Main Page  
-Step N + 1: Render icons at bottom of screen:  
-* Book icon [to collection]  
-* 'Take Photo' button  
-* empty icon on bottom right  
-
-Step N + 2: Press leftmost [book] icon to navigate to collection page  
-Step N + 3: Press middle icon to take a picture    
-Step N + 4: Press rightmost icon to navigate to account page  
-
-
-## [024] As a user, I want to see if I tried to confirm my password and entered the password wrong.
-
-Step N + 0: Navigate to registration page  
-Step N + 1: Enter input information:
-
-> Username: testaccount  
-> Email: test@example.com  
-> Password: examplePassword  
-> Confirm Password: examplePass  
-
-Step N + 2: Press Sign Up button  
-Step N + 3: Error message 'Passwords do not match' appear above Sign Up button  
-Step N + 4: Change Confirm Password to '*examplePassword*'  
-Step N + 5: Press Sign Up button  
-Step N + 6: Show alert that you sign up  
-
-
-## [025] As a user, I want to see a registration page so I can create an account for the app.
-
-Step N + 0: Load the app  
-Step N + 1: Splash Screen loads  
-Step N + 2: Login page renders 'Don't Have an account? Register here'  
-Step N + 3: 'Register here' is primary color, indicating a link  
-Step N + 4: Click 'Register here'  
-Step N + 5: Registration page renders input fields:  
-* Username  
-* Email  
-* Password  
-* Confirm Password  
-
-Step N + 6: Registration page renders Sign Up button  
-
-
-## [028] As a user, I want to make sure my email and password is correctly passed to the app so I can later log in
-
-Step N + 0: Navigate to registration page  
-Step N + 1: Sign up using:  
-
-> Username: testaccount  
-> Email: test@example.com  
-> Password: examplePassword  
-> Confirm Password: examplePassword  
-
-Step N + 2: Check Firestore for username 'testaccount' with email 'test@example.com'  
-Step N + 3: Account has been created, as it does show up in Cloud Firestore  
-Step N + 4: Press Alert button for verifying email  
-Step N + 5: Click 'Log in' highlighted with the primary color at the bottom of the screen  
-Step N + 6: Use previously created credentials in input fields  
-Step N + 7: Press Login button  
-Step N + 8: Be brought to main page  
-
-
-## [031] As a user, I should be able to verify my account through an automated email sent to me after registration.
-
-Step N + 0: Navigate to registration page  
-Step N + 1: Sign up using personal email  
-Step N + 2: Check email  
-Step N + 3: Received verification email:  
-> From: Spot Team  
-> 
-> Hello,  
-> Follow this link to verify your email address.  
-> [ verification link ]  
-> If you didn’t ask to verify this address, you can ignore this email.  
->   
-> Thanks,  
-> Your project-619570392299 team  
-
-Step N + 4: Click verification email  
-Step N + 5: Navigate to Log in page  
-Step N + 6: Log in using previous credentials  
-
-## [032] As a user, I want to be able to view the account page
-
-Step N + 0: Be on Main Page  
-Step N + 1: Bottom right should render a button  
-Step N + 2: Click on button  
-Step N + 3: You should be on account page, seen by the "Account" heading at the top  
-Step N + 4: When I load page, my profile picture appears on top, logout button on bottom  
-Step N + 5: I click on the back button, it brings me back to main page  
-
+### Collection Page
+| No. | Step to Reproduce | Expected Behavior |
+|-----|-------------------|-------------------|
+|1|Press back button on navigation bar|User is brought to 'main' page
+|2|Press an item is the scrollable list|Carousel scrolls to corresponding item
+|3|Scroll in Carousel|Nothing happens
+|4|Swipe up and down in vertical list|list moves up and down depending on swipe direction
