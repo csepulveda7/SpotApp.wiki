@@ -1,3 +1,5 @@
+## Below is a list of all dog breeds that will be able to be scanned by SPOT!
+
 |SPOT Compatible Breeds|
 |--------------|
 |Affenpinscher|
