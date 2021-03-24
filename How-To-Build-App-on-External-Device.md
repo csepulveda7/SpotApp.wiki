@@ -95,4 +95,4 @@ _Written by: Cris Sepulveda (1/25/21)_
 19. If the phone doesn't automatically reload, shake the device and press "Reload".
 20. You should be able to use the app from here, even if you disconnect it from the USB cable.
 
-_Written by: Lucas Saber (3/35/21)_
+_Written by: Lucas Saber (3/23/21)_
