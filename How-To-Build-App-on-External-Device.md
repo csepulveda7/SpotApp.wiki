@@ -88,11 +88,14 @@ _Written by: Cris Sepulveda (1/25/21)_
 14. Save and reload the app.
 15. Next, shake your device to open the developer options.
 16. Go to Settings->Debug server host & port for device and enter the IPv4 address from earlier with ":8081" at the end. 
-    * (Here's an example of how this should look: 192.168.0.47:8081)
+    * (Here's an example of how this would look: 192.168.0.47:8081)
 17. Press back and shake your device again, then open "Change Bundle Location". 
 18. Enter the IPv4 address from earlier with ":8081" at the end. 
-    * (Here's an example of how this should look: 192.168.0.47:8081)
+    * (Here's an example of how this would look: 192.168.0.47:8081)
 19. If the phone doesn't automatically reload, shake the device and press "Reload".
 20. You should be able to use the app from here, even if you disconnect it from the USB cable.
+
+(Note: If you want to use the app and node server while connected to USB, you need to change the addresses back to localhost in the config.js file used earlier)
+* (Here's an example of how this should look: http://localhost:3001)
 
 _Written by: Lucas Saber (3/23/21)_
