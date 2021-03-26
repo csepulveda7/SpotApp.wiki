@@ -65,7 +65,7 @@ Our app must uphold the expectations of a professional mobile app. This means th
 Click [here](https://www.figma.com/proto/NCPt5b6yBtPeFukML75Z1W/SPOT-App?node-id=66%3A0&scaling=scale-down) to try our prototype demo!
 
 <p align="center">
-  <img src="https://i.imgur.com/qwmLKdX.png" alt="wireframe" width="900" height="700">
+  <img src="https://i.imgur.com/oJHWkCd.png" alt="wireframe" width="1418" height="808">
 </p>
 
 Our UI wireframe shows how the flow from screen to screen will work and how the users will be navigating through the app to get to and from features. There are multiple different routes throughout our app depending on what the user wants to do, however, we tried to keep our application at a minimum of 6 unique screens (not including popups) that can be easily navigatable in no more than 2 or 3 button clicks or swipes. 
