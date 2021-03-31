@@ -8,14 +8,14 @@ Our system context diagram shows the relationship between our overall system and
 
 ### System Container Diagram
 <p align="center">
-  <img src="https://i.imgur.com/NSdMhDD.jpg" alt="Container" width="900" height="700">
+  <img src="https://i.imgur.com/FtSgZ7D.png" alt="Container" width="900" height="700">
 </p>
 
 Our system container diagram gives a deeper look at our Dog Classification System and its inner containers. Our system hosts both our Spot mobile app and our backend server that works on classifying images as well as communicating with the database as well as our APIs, such as the Wikipedia API and the Petfinder API. 
 
 ### System Component Diagram
 <p align="center">
-  <img src="https://i.imgur.com/eSsD8tF.jpg" alt="Component" width="900" height="700">
+  <img src="https://i.imgur.com/khiVvFY.png" alt="Component" width="900" height="700">
 </p>
 
 Our system component diagram takes the deepest look into our system by splitting it up into its most vital components. First we see the mobile app, which will allow users to interact with our dog classification system, hosted on our backend server. The mobile app will communicate to our server through API calls and interact with the appropriate controller for the task it is attempting to do. These controllers will then refer to their respective models in order to get/send the information necessary to follow through with the request. These models will then communicate with either the database system or our external APIs (Wikipedia & Petfinder) to get/send the information necessary, and then send it all back up to the mobile app for users to view. 
